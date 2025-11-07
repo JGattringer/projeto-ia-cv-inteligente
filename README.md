@@ -352,37 +352,6 @@ Desenvolvedora Full Stack | StartupTech | 2022 - Atual
    - Requer validação humana do resultado final
    - Modelo não "entende" realmente, apenas transforma texto
 
-### Viabilidade da Solução
-
-**Score: 8.5/10**
-
-✅ **Viável para uso real** com supervisão humana
-✅ **Economiza tempo** significativo (15-20 min → 2-3 min)
-✅ **Resultados consistentes** quando bem configurado
-⚠️ **Requer ajustes finais** manuais para perfeição
-
----
-
-## 🔮 Próximos Passos
-
-Para desenvolvimento completo da solução:
-
-### Curto Prazo
-- [ ] Interface web (Streamlit ou Gradio)
-- [ ] Suporte a upload de PDFs
-- [ ] Exportação em múltiplos formatos (PDF, DOCX)
-
-### Médio Prazo
-- [ ] Fine-tuning do modelo com currículos reais
-- [ ] Sistema de feedback para melhorias contínuas
-- [ ] Suporte a múltiplos idiomas
-
-### Longo Prazo
-- [ ] API REST para integração
-- [ ] Análise de compatibilidade CV x Vaga (%)
-- [ ] Sugestões de cursos/habilidades a desenvolver
-- [ ] Deploy em cloud para uso público
-
 ---
 
 ## 📚 Referências
@@ -405,7 +374,7 @@ Para desenvolvimento completo da solução:
 
 **Projeto Acadêmico**
 - Disciplina: Inteligência Artificial Aplicada
-- Data: 2024
+- Data: 2025
 
 ---
 
@@ -427,7 +396,3 @@ Para dúvidas sobre o projeto:
 - Revise a documentação completa em `/docs`
 - Consulte os diagramas técnicos
 - Veja exemplos de execução
-
----
-
-**Desenvolvido com 💙 usando Inteligência Artificial**
