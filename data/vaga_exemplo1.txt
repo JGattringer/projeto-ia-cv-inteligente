@@ -1,0 +1,50 @@
+DESENVOLVEDOR(A) BACKEND PYTHON - PLENO
+
+Empresa: TechCorp Solutions
+Localização: São Paulo/SP - Híbrido
+Tipo: CLT - Full Time
+
+SOBRE A VAGA:
+Estamos buscando um(a) Desenvolvedor(a) Backend Python Pleno para integrar nosso time de engenharia. Você será responsável por desenvolver e manter microsserviços escaláveis que atendem milhões de usuários diariamente.
+
+RESPONSABILIDADES:
+• Desenvolver e manter APIs RESTful robustas usando Python
+• Implementar arquitetura de microsserviços com Docker e Kubernetes
+• Trabalhar com bancos de dados relacionais (PostgreSQL) e NoSQL (MongoDB)
+• Escrever testes automatizados (unitários e de integração)
+• Participar de code reviews e garantir qualidade do código
+• Colaborar com equipes de frontend e produto em metodologia ágil
+• Monitorar performance e otimizar consultas de banco de dados
+• Implementar práticas de CI/CD com GitLab
+
+REQUISITOS OBRIGATÓRIOS:
+• 2-4 anos de experiência com desenvolvimento Python
+• Experiência sólida com Django ou Flask
+• Conhecimento de bancos de dados relacionais (PostgreSQL, MySQL)
+• Experiência com desenvolvimento de APIs RESTful
+• Conhecimento de Git e versionamento de código
+• Familiaridade com metodologias ágeis (Scrum/Kanban)
+• Capacidade de trabalhar em equipe
+
+REQUISITOS DESEJÁVEIS:
+• Experiência com Docker e containerização
+• Conhecimento de Kubernetes
+• Experiência com bancos NoSQL (MongoDB, Redis)
+• Conhecimento de AWS (EC2, S3, RDS)
+• Experiência com testes automatizados (pytest, unittest)
+• Conhecimento de arquitetura de microsserviços
+• Experiência com message brokers (RabbitMQ, Kafka)
+
+DIFERENCIAIS:
+• Contribuições em projetos open source
+• Certificações em cloud (AWS, GCP, Azure)
+• Conhecimento de outras linguagens (Go, Java)
+
+O QUE OFERECEMOS:
+• Salário compatível com o mercado
+• Vale refeição e vale transporte
+• Plano de saúde e odontológico
+• Auxílio home office
+• Horário flexível
+• Ambiente de trabalho colaborativo e desafiador
+• Oportunidades de crescimento profissional

@@ -1,0 +1,59 @@
+DESENVOLVEDOR(A) FRONTEND REACT - SÊNIOR
+
+Fintech Brasil | Remoto
+Regime: PJ | Dedicação: Full-time
+
+SOBRE NÓS:
+Somos uma fintech em rápido crescimento que está revolucionando o mercado financeiro brasileiro. Nossa missão é democratizar o acesso a serviços financeiros através de tecnologia de ponta.
+
+DESCRIÇÃO DA VAGA:
+Buscamos um(a) Desenvolvedor(a) Frontend Sênior especializado em React para liderar tecnicamente o desenvolvimento de nossa plataforma web. Você será responsável por criar experiências excepcionais para nossos usuários e mentorar desenvolvedores júnior/pleno.
+
+O QUE VOCÊ VAI FAZER:
+• Desenvolver e arquitetar aplicações web complexas usando React e TypeScript
+• Implementar state management com Redux ou Context API
+• Criar componentes reutilizáveis seguindo design system da empresa
+• Garantir performance e otimização de aplicações (Core Web Vitals)
+• Realizar code reviews e mentorar desenvolvedores menos experientes
+• Colaborar com designers (Figma) para implementar interfaces pixel-perfect
+• Implementar testes automatizados (Jest, React Testing Library, Cypress)
+• Participar de decisões técnicas e arquiteturais do produto
+• Trabalhar em ambiente ágil com squads multidisciplinares
+
+REQUISITOS MANDATÓRIOS:
+• 5+ anos de experiência com desenvolvimento frontend
+• 3+ anos de experiência sólida com React e ecossistema (Hooks, Context, etc)
+• Domínio de TypeScript
+• Experiência com state management (Redux, Zustand, Recoil)
+• Proficiência em HTML5, CSS3, JavaScript ES6+
+• Experiência com ferramentas de build (Webpack, Vite)
+• Conhecimento de testes automatizados (Jest, Testing Library)
+• Familiaridade com versionamento Git e GitHub/GitLab
+• Inglês técnico para leitura de documentação
+
+DIFERENCIAIS:
+• Experiência com Next.js e SSR/SSG
+• Conhecimento de Tailwind CSS ou Styled Components
+• Experiência com micro-frontends
+• Conhecimento de acessibilidade (WCAG)
+• Experiência em fintechs ou produtos financeiros
+• Contribuições open source
+• Conhecimento de CI/CD e DevOps básico
+• Experiência com GraphQL
+
+HABILIDADES COMPORTAMENTAIS:
+• Comunicação clara e objetiva
+• Autonomia para resolver problemas complexos
+• Capacidade de mentorar e compartilhar conhecimento
+• Proatividade e senso de dono
+• Adaptabilidade a mudanças rápidas
+
+BENEFÍCIOS:
+• Salário competitivo (R$ 12.000 - R$ 16.000 PJ)
+• 100% remoto com flexibilidade de horário
+• Auxílio home office (R$ 500/mês)
+• Budget para cursos e eventos
+• Plano de saúde e odontológico
+• Gympass
+• Day off no aniversário
+• Ambiente inovador e desafiador

@@ -1,0 +1,57 @@
+Carlos Eduardo Mendes
+carlos.mendes@gmail.com | (11) 91234-5678 | São Paulo, SP
+GitHub: github.com/carlosmendes | Portfolio: carlosmendes.dev
+
+OBJETIVO:
+Atuar como desenvolvedor de software contribuindo com minhas habilidades técnicas e aprendizado contínuo.
+
+EXPERIÊNCIA:
+
+Desenvolvedor Júnior | CodeLab Tecnologia | Junho 2022 - Presente
+- Desenvolvimento de features para sistema web usando React e TypeScript
+- Integração com APIs REST desenvolvidas em Node.js
+- Participação em dailies, plannings e retrospectivas do time
+- Criação de componentes reutilizáveis e documentação técnica
+- Uso de Git para controle de versão e trabalho colaborativo
+
+Desenvolvedor Freelancer | Autônomo | Janeiro 2021 - Maio 2022
+- Criação de websites para pequenos negócios usando WordPress
+- Desenvolvimento de landing pages com HTML, CSS e JavaScript
+- Customização de temas e plugins WordPress
+- Atendimento direto ao cliente e levantamento de requisitos
+
+FORMAÇÃO:
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas
+Faculdade de Tecnologia (FATEC) | 2020 - 2023 | Concluído
+
+PROJETOS PESSOAIS:
+
+E-commerce Fullstack (2023)
+- Plataforma de vendas online desenvolvida com React + Node.js + MongoDB
+- Implementação de carrinho de compras, checkout e painel administrativo
+- Deploy na Vercel (frontend) e Heroku (backend)
+- Link: github.com/carlosmendes/ecommerce-project
+
+API de Gerenciamento de Tarefas (2022)
+- API RESTful desenvolvida em Python com FastAPI
+- CRUD completo com autenticação JWT
+- Documentação automática com Swagger
+- Testes unitários com pytest
+
+COMPETÊNCIAS TÉCNICAS:
+
+Frontend: React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+Backend: Node.js, Express, Python, FastAPI
+Bancos de Dados: MongoDB, PostgreSQL, MySQL
+Ferramentas: Git, GitHub, VS Code, Postman, Figma, Docker (básico)
+Outros: RESTful APIs, Scrum, WordPress, npm, yarn
+
+IDIOMAS:
+Português: Nativo
+Inglês: Intermediário (leitura técnica e documentações)
+
+INFORMAÇÕES ADICIONAIS:
+- Apaixonado por resolver problemas com código
+- Sempre buscando aprender novas tecnologias
+- Experiência com trabalho remoto e comunicação assíncrona

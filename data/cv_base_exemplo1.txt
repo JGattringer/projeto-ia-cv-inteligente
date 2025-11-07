@@ -1,0 +1,46 @@
+Maria Santos
+Email: maria.santos@email.com | Telefone: (21) 99876-5432
+LinkedIn: linkedin.com/in/mariasantos
+
+RESUMO:
+Profissional de tecnologia com experiência em desenvolvimento de software e análise de dados.
+
+EXPERIÊNCIA PROFISSIONAL:
+
+Desenvolvedora Full Stack | StartupTech Inovações | Mar 2022 - Atual
+• Desenvolvimento de aplicações web usando React no frontend e Node.js no backend
+• Implementação de funcionalidades usando JavaScript, HTML5 e CSS3
+• Integração com APIs REST e bancos de dados MongoDB
+• Participação em reuniões diárias de sprint e cerimônias ágeis (Scrum)
+• Colaboração com equipe de 5 desenvolvedores usando Git/GitHub
+
+Estagiária de Desenvolvimento | Empresa Digital LTDA | Jan 2021 - Fev 2022
+• Suporte no desenvolvimento de websites responsivos
+• Manutenção de código em projetos PHP e MySQL
+• Criação de scripts de automação em Python
+• Testes manuais de funcionalidades
+
+Monitora de Programação | Universidade Federal | Ago 2020 - Dez 2020
+• Auxílio a alunos em disciplinas de Programação I e II
+• Ensino de lógica de programação e estruturas de dados
+• Preparação de materiais didáticos e exercícios
+
+FORMAÇÃO ACADÊMICA:
+Bacharelado em Sistemas de Informação
+Universidade Federal do Rio de Janeiro (UFRJ) | 2018 - 2022
+
+CURSOS E CERTIFICAÇÕES:
+• Desenvolvimento Web Full Stack - Udemy (2021)
+• Python para Análise de Dados - Coursera (2020)
+• Scrum Foundation Professional Certificate - CertiProf (2022)
+
+HABILIDADES TÉCNICAS:
+Linguagens: JavaScript, Python, HTML5, CSS3, PHP, SQL
+Frameworks: React, Node.js, Express, Django
+Bancos de Dados: MongoDB, MySQL, PostgreSQL
+Ferramentas: Git, GitHub, VS Code, Docker (básico), Figma
+Metodologias: Scrum, Kanban
+
+IDIOMAS:
+• Português: Nativo
+• Inglês: Intermediário (leitura e escrita)

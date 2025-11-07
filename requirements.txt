@@ -1,0 +1,15 @@
+# Dependências do Projeto: Gerador de Currículos Personalizados
+# Python 3.8+
+
+# Hugging Face e Transformers
+transformers==4.36.2
+torch==2.1.2
+tokenizers==0.15.0
+
+# Utilidades
+sentencepiece==0.1.99
+protobuf==3.20.3
+accelerate==0.25.0
+
+# Opcional: para melhor performance
+numpy==1.24.3
